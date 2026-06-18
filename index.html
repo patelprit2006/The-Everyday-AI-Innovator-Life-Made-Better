@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LifeSync AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="theme-toggle" id="themeToggle">
+    <div class="toggle-circle" id="toggleCircle">🌙</div>
+</div>
+
+<header>
+    <h1>Make Life Better with AI</h1>
+    <p>Your smart everyday assistant</p>
+</header>
+
+<div class="container">
+
+    <!-- Task Manager -->
+    <div class="card">
+        <h3>Task Manager</h3>
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add Task</button>
+        <ul id="taskList"></ul>
+    </div>
+
+    <!-- Finance Tracker -->
+    <div class="card">
+        <h3>Finance Tracker</h3>
+        <input type="number" id="expenseInput" placeholder="Enter amount">
+        <button onclick="addExpense()">Add Amount</button>
+        <ul id="expenseList"></ul>
+        <p id="totalExpense"></p>
+    </div>
+
+    <div class="card">
+    <h3>Health Tracker</h3>
+
+    <input type="number" id="waterInput" placeholder="Water Intake (Liters)">
+    <input type="number" id="sleepInput" placeholder="Sleep (Hours)">
+    <input type="number" id="stepsInput" placeholder="Steps Walked">
+
+    <button onclick="calculateHealth()">Check Health</button>
+
+    <div id="healthOutput"></div>
+</div>
+    <!-- Daily Motivation -->
+    <div class="card">
+        <h3>Daily Motivation</h3>
+        <button onclick="getMotivation()">Get Motivation</button>
+        <p id="motivationOutput"></p>
+    </div>
+
+    <!-- AI Chatbot -->
+    <div class="card">
+        <h3>AI Chatbot</h3>
+        <input type="text" id="chatInput" placeholder="Ask anything...">
+        <button onclick="sendMessage()">Send</button>
+        <div id="chatBox"></div>
+    </div>
+
+    <!-- BMI Calculator -->
+    <div class="card">
+        <h3>BMI Calculator</h3>
+        <input type="number" id="weightInput" placeholder="Weight (kg)">
+        <input type="number" id="heightInput" placeholder="Height (cm)">
+        <button onclick="calculateBMI()">Calculate BMI</button>
+        <p id="bmiOutput"></p>
+    </div>
+
+    <!-- AI Diet Planner -->
+<div class="card">
+    <h3>AI Diet Planner</h3>
+
+    <input type="number" id="dietWeight" placeholder="Weight (kg)">
+    <input type="number" id="dietHeight" placeholder="Height (cm)">
+
+    <select id="goalInput">
+        <option value="loss">Weight Loss</option>
+        <option value="maintain">Maintain Weight</option>
+        <option value="gain">Weight Gain</option>
+    </select>
+
+    <select id="foodType">
+        <option value="veg">Vegetarian</option>
+        <option value="nonveg">Non-Vegetarian</option>
+    </select>
+
+    <button onclick="generateDiet()">Generate Diet Plan</button>
+    <button onclick="downloadDietPDF()">Download PDF</button>
+
+    <div id="dietChart"></div>
+</div>
+   <!-- Workout Suggestion -->
+<div class="card">
+    <h3>AI Workout Planner</h3>
+
+    <select id="workoutType">
+        <option value="biceps">Biceps</option>
+        <option value="triceps">Triceps</option>
+        <option value="chest">Chest</option>
+        <option value="back">Back</option>
+        <option value="legs">Legs</option>
+        <option value="shoulder">Shoulder</option>
+        <option value="abs">Abs</option>
+        <option value="fullbody">Full Body</option>
+    </select>
+
+    <button onclick="generateWorkout()">Generate Workout</button>
+    <button onclick="downloadWorkoutPDF()">Download PDF</button>
+
+    <div id="workoutPlan"></div>
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
